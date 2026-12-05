@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BLACKOUT — Delete Your Way to the Truth</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <div>
+      <h1>BLACK<span class="bar">OUT</span></h1>
+      <p class="tagline">Delete your way to the truth. Every bloated document hides one honest sentence.</p>
+    </div>
+    <div class="scorebox">
+      <div class="num" id="score">0</div>
+      <div class="lab">TRUTH POINTS</div>
+    </div>
+  </header>
+
+  <section class="howto">
+    <div class="step"><b>1 · REDACT</b><br>Click a word to black it out. Click again to restore it.
+      <div class="example">the <span class="gone">very</span> <span class="gone">long</span> memo lied</div></div>
+    <div class="step"><b>2 · READ WHAT STANDS</b><br>The words left standing must form one true sentence — exactly the count shown.</div>
+    <div class="step"><b>3 · DECLASSIFY</b><br>Press CHECK (or C). Hint (H) underlines one true word for −15. Reset is R. Eight documents.</div>
+  </section>
+
+  <div id="play">
+    <div class="meta">
+      <span class="file" id="file"></span>
+      <span class="clue" id="clue"></span>
+      <span class="keep">KEEP <b id="keep-count">0</b> / <span id="keep-target">0</span> WORDS</span>
+    </div>
+    <div class="doc" id="doc"></div>
+    <div class="truth">
+      <span class="lab">WHAT STANDS:</span>
+      <span class="sentence" id="truth-sentence"></span>
+    </div>
+    <div class="controls">
+      <button class="act" id="check">CHECK THE TRUTH</button>
+      <button class="act ghost" id="hint">HINT −15</button>
+      <button class="act ghost" id="reset">RESET</button>
+      <button class="act" id="next" hidden>NEXT DOCUMENT →</button>
+      <span class="feedback" id="feedback"></span>
+      <span class="dots" id="dots"></span>
+    </div>
+  </div>
+
+  <section class="final" id="final" hidden>
+    <div class="grade" id="grade">S</div>
+    <p id="final-line"></p>
+    <button class="act" id="again">REDACT AGAIN</button>
+  </section>
+
+  <div class="stamp" id="stamp">DECLASSIFIED</div>
+</main>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
